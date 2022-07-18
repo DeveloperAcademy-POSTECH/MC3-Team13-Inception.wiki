@@ -15,11 +15,12 @@
 
 ## Commit Naming Convention
 - Commit 은 [gitmoji](https://gitmoji.dev/) 와 Commit 이름을 혼합하여 사용한다.
+- Commit 내용 마지막에는 이슈넘버를 등록해준다. (`#이슈번호`)
 - 네이밍에 있어서 영어는 소문자만 사용한다.
-> 🐛 fix : 툴이 그리드를 벗어나는 현상 해결
 
-- 버그 수정시 다음과 같이 Commit 메세지를 작성한다.
+> ✨ feat : 수면계산 기능 추가 #7 <br/>
 > 🐛 fix : 버그 수정 #6
+
 <img width="1022" alt="image" src="https://user-images.githubusercontent.com/63157395/179434135-77d25239-2f95-4c01-89f8-74f7476d2c8d.png">
 
 
