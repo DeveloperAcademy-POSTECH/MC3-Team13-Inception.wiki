@@ -1,6 +1,4 @@
 # Git/Github Conventions
-
-### 기본원칙
 > 1개의 이슈에 대해 1개의 Branch 1개의 PR을 사용한다.
 
 # Branch
